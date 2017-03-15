@@ -2,7 +2,7 @@
 
 ## Open source wrapper for massive Codeml execution
 
-Clarisse is a wrapper for Codeml that makes phylogenetic analysis over a large number of organisms and genes easier for researchers. It has been developed at the <a href="http://langebio.cinvestav.mx/bmd/"> [Biomolecular Diversity Laboratory] (http://tripplab.com).
+Clarisse is a wrapper for Codeml that makes phylogenetic analysis over a large number of organisms and genes easier for researchers. It has been developed at the [Biomolecular Diversity Laboratory](http://tripplab.com).
 
 ### Features
 
@@ -16,7 +16,7 @@ Clarisse is in the process of being published. If you find it useful and it help
 
 ### License
 
-The project has been released under the [General Public License version 3](http://www.gnu.org/copyleft/gpl.html">http://www.gnu.org/copyleft/gpl.html)
+The project has been released under the [General Public License version 3](http://www.gnu.org/copyleft/gpl.html)
 
 ### Usage
 
